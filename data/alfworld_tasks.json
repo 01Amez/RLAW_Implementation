@@ -1,0 +1,63 @@
+[
+  {
+    "task_id": "alfworld_task_1",
+    "task_type": "Clean and Place",
+    "goal": "clean a sponge and place it on the vanity table",
+    "scene_id": "FloorPlan_FloorPlan2_physics",
+    "objects": ["sponge", "sink", "faucet", "vanity table", "toilet", "cabinet"],
+    "difficulty": "Medium",
+    "unseen": true,
+    "initial_state": "You are in the bathroom. You see a sink with a dirty sponge and a faucet, and a vanity table.",
+    "optimal_path": [
+      {"action": "go to sink", "observation": "You approach the sink."},
+      {"action": "clean sponge", "observation": "The sponge is washed clean."},
+      {"action": "take sponge", "observation": "You pick up the sponge."},
+      {"action": "place sponge on vanity", "observation": "Sponge placed on vanity table. Goal achieved!"}
+    ]
+  },
+  {
+    "task_id": "alfworld_task_2",
+    "task_type": "Pick and Place",
+    "goal": "put a clean mug in the cabinet",
+    "scene_id": "FloorPlan_FloorPlan15_physics",
+    "objects": ["mug", "cabinet", "faucet", "countertop", "fridge"],
+    "difficulty": "Easy",
+    "unseen": false,
+    "initial_state": "You are in the kitchen. You see a countertop with a clean mug, a sink, and a closed cabinet.",
+    "optimal_path": [
+      {"action": "take mug", "observation": "You pick up the clean mug."},
+      {"action": "open cabinet", "observation": "You open the cabinet. It is empty inside."},
+      {"action": "put mug in cabinet", "observation": "Mug placed in cabinet. Goal achieved!"}
+    ]
+  },
+  {
+    "task_id": "alfworld_task_3",
+    "task_type": "Examine in Light",
+    "goal": "look at a book under the desk lamp",
+    "scene_id": "FloorPlan_FloorPlan208_physics",
+    "objects": ["book", "desk", "desk lamp", "bed", "drawer"],
+    "difficulty": "Medium",
+    "unseen": true,
+    "initial_state": "You are in the bedroom. You see a desk lamp, a closed drawer, and a book on the desk.",
+    "optimal_path": [
+      {"action": "take book from desk", "observation": "You pick up the book."},
+      {"action": "turn on desk lamp", "observation": "You turn on the desk lamp. Light shines onto the desk."},
+      {"action": "examine book under desk lamp", "observation": "You look at the book under the light. Goal achieved!"}
+    ]
+  },
+  {
+    "task_id": "alfworld_task_4",
+    "task_type": "Heat and Place",
+    "goal": "heat a potato and put it on the counter",
+    "scene_id": "FloorPlan_FloorPlan4_physics",
+    "objects": ["potato", "microwave", "countertop", "sink"],
+    "difficulty": "Hard",
+    "unseen": true,
+    "initial_state": "You are in the kitchen. You see a cold potato in the sink, a microwave, and a counter.",
+    "optimal_path": [
+      {"action": "take potato", "observation": "You pick up the cold potato."},
+      {"action": "heat potato in microwave", "observation": "You heat the potato in the microwave. It is now hot."},
+      {"action": "place potato on counter", "observation": "Hot potato placed on counter. Goal achieved!"}
+    ]
+  }
+]

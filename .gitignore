@@ -1,0 +1,49 @@
+# Python bytecode / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+bin/
+lib/
+include/
+pip-selfcheck.json
+
+# Model checkpoints / Fine-tuning results / Weights (very large files)
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.onnx
+*.safetensors
+results_critic_lora/
+models/
+checkpoints/
+logs/
+
+# Dataset files (avoid uploading massive datasets, though small mock JSONs are fine)
+# data/
+
+# Environmental variables / Secrets / Keys
+.env
+.env.*
+.secrets
+
+# IDE and Editor configurations
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# OS-generated files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,28 @@
+Testing LLMActor initialization and prompt compiling...
+Initializing Tokenizer for: Qwen/Qwen2.5-0.5B-Instruct...
+Loading Actor Model (Qwen/Qwen2.5-0.5B-Instruct) on cpu...
+
+--- Compiled Prompt Sample ---
+System: You are an autonomous agent operating in a partially observable environment. You are given a Goal. At each step, analyze your observation history and Graph Memory, formulate a reasoning trace (Thought), and select a single action (Action) in JSON format exactly as follows:
+{
+  "thought": "your logical reasoning about the current state and what to do next",
+  "action": "your chosen action or tool invocation"
+}
+Keep thoughts concise. Do not repeat previous failed actions. Execute only valid actions.
+Goal: clean a sponge and place it on the vanity table
+Graph Memory:
+- Entity 'sponge' (object) is in 'sink'
+Interaction History:
+Step 1:
+  Action Executed: go to bathroom
+  Observation Returned: You are in the bathroom. You see a sink and a toilet.
+Step 2:
+  Action Executed: take sponge
+  Observation Returned: The sponge is dirty.
+  Critique Feedback: You must wash the sponge.
+
+Generate your next Thought and Action in JSON format:
+
+Testing parsing helper...
+Parsed Thought: 'I need to clean this sponge before putting it on the table.'
+Parsed Action: 'clean sponge with faucet'

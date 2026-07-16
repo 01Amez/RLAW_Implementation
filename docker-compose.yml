@@ -1,0 +1,20 @@
+version: '3.8'
+
+services:
+  rlaw:
+    build: .
+    image: rlaw-agent:latest
+    container_name: rlaw_executor
+    # Enable GPU support for the container
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    volumes:
+      # Mount the current directory to allow live code updates and data access
+      - .:/app
+    # Default command, can be overridden using docker-compose run
+    command: python 6_Evaluation_and_Ablations/evaluate.py

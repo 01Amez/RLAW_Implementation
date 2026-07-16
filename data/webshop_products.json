@@ -1,0 +1,56 @@
+[
+  {
+    "asin": "B09FHZ7W8G",
+    "title": "Red Wireless Noise-Canceling Bluetooth Headphones Over-Ear with Built-in Mic",
+    "price": 39.99,
+    "description": "Premium wireless over-ear headphones featuring active noise cancellation (ANC), high-fidelity audio drivers, and up to 30 hours of playback time. Comfortable memory protein earmuffs ensure long-lasting wear.",
+    "bullet_points": [
+      "Active Noise Cancellation (ANC) blocks out ambient city traffic or cabin noise.",
+      "Dual 40mm large-aperture drivers deliver deep, accurate bass response.",
+      "Built-in microphone for hands-free calls and voice assistant controls.",
+      "Fast charging USB-C capability gets 2 hours of playback on a 5-minute charge."
+    ],
+    "attributes": {
+      "color": ["red", "black", "silver"],
+      "connection": ["wireless", "wired"],
+      "features": ["noise-canceling", "waterproof"]
+    },
+    "category": "Electronics > Headphones"
+  },
+  {
+    "asin": "B0892D123F",
+    "title": "Unisex 100% Organic Cotton Blue Casual Crewneck T-Shirt",
+    "price": 19.99,
+    "description": "Ultra-soft unisex crewneck t-shirt constructed from 100% GOTS certified organic cotton. Garment dyed to resist shrinking and fading over time. Relaxed comfortable fit suitable for daily wear.",
+    "bullet_points": [
+      "100% GOTS certified organic combed ring-spun cotton.",
+      "Double-needle stitched sleeve and bottom hems for maximum durability.",
+      "Tagless labels for friction-free comfort.",
+      "Eco-friendly non-toxic dyes used in production."
+    ],
+    "attributes": {
+      "color": ["blue", "grey", "white", "navy"],
+      "size": ["small", "medium", "large", "x-large"],
+      "material": ["cotton"]
+    },
+    "category": "Clothing > Unisex > Tops"
+  },
+  {
+    "asin": "B07H812J99",
+    "title": "Waterproof Outdoor Running Shoes for Men and Women - Black & Orange",
+    "price": 89.99,
+    "description": "All-weather trail running shoes featuring breathable waterproof mesh membranes, heavy-grip anti-slip rubber lug outsoles, and dual-density EVA midsoles for superior shock absorption.",
+    "bullet_points": [
+      "Breathable waterproof membrane keeps feet dry in wet terrain.",
+      "High-grip rubber lugged outsole provides traction on wet mud and slippery rock surfaces.",
+      "Durable synthetic toe overlay protects against rocks and debris.",
+      "Reflective safety striping for night visibility."
+    ],
+    "attributes": {
+      "color": ["black", "orange", "grey"],
+      "size": ["8", "9", "10", "11", "12"],
+      "features": ["waterproof", "anti-slip"]
+    },
+    "category": "Shoes > Athletic > Trail Running"
+  }
+]

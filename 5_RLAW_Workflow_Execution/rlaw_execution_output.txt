@@ -1,0 +1,77 @@
+=== rlaw_loop.py expected output ===
+Initializing Mock Agent Loop...
+Loading Mock LLM Actor...
+Loading Mock LLM Critic...
+
+--- Starting Episode: 'clean a sponge and place it on the vanity table' ---
+
+[Environment Step 1]
+Current Observation: You are in the bathroom. You see a sink containing a dirty sponge, a faucet, and a vanity table.
+  > Actor Proposal (Try 1): Thought: 'I should approach the sink to locate the sponge.' | Action: 'go to sink'
+  > Critic: PASS (Score=0.95)
+
+[Environment Step 2]
+Current Observation: You are at the sink. You see a faucet and a dirty sponge.
+  > Actor Proposal (Try 1): Thought: 'The sponge is in the sink. I should pick it up now.' | Action: 'take sponge'
+  > Critic: REJECT (Score=0.35) Reason: 'The sponge is dirty. You must clean it before placing it.'
+  > Actor Proposal (Try 2): Thought: 'Correcting based on critique feedback. I must wash the sponge first.' | Action: 'clean sponge with faucet'
+  > Critic: PASS (Score=0.95)
+
+[Environment Step 3]
+Current Observation: You turn on the faucet. The sponge is now clean.
+  > Actor Proposal (Try 1): Thought: 'Now that I have washed the sponge, I can pick it up.' | Action: 'take sponge'
+  > Critic: PASS (Score=0.95)
+
+[Environment Step 4]
+Current Observation: You pick up the clean sponge.
+  > Actor Proposal (Try 1): Thought: 'Placing the clean sponge on the vanity table to complete the goal.' | Action: 'place sponge on vanity'
+  > Critic: PASS (Score=0.95)
+
+================ Episode Run Finished ================
+Success: True
+Total Steps Taken: 4
+Total Critic Rejections: 1
+Execution History:
+  Step 1: Action='go to sink' -> Obs='You are at the sink. You see a faucet and a dirty sponge.'
+  Step 2: Action='clean sponge with faucet' -> Obs='You turn on the faucet. The sponge is now clean.'
+  Step 3: Action='take sponge' -> Obs='You pick up the clean sponge.'
+  Step 4: Action='place sponge on vanity' -> Obs='You place the clean sponge on the vanity table. Task successfully accomplished!'
+
+
+=== react_baseline.py expected output ===
+Loading Mock ReAct Actor...
+
+--- Starting ReAct Baseline Episode: 'clean a sponge and place it on the vanity table' ---
+
+[ReAct Step 1]
+Current Observation: You are in the bathroom. You see a sink containing a dirty sponge, a faucet, and a vanity table.
+  > Actor Proposal: Thought: 'I should approach the sink to find the sponge.' | Action: 'go to sink'
+
+[ReAct Step 2]
+Current Observation: You are at the sink. You see a faucet and a dirty sponge.
+  > Actor Proposal: Thought: 'The sponge is in the sink. I should take it.' | Action: 'take sponge'
+
+[ReAct Step 3]
+Current Observation: You pick up the dirty sponge.
+  > Actor Proposal: Thought: 'I have the sponge. I will place it on the vanity.' | Action: 'place sponge on vanity'
+
+[ReAct Step 4]
+Current Observation: You place the dirty sponge on the vanity. Goal requires a clean sponge.
+  > Actor Proposal: Thought: 'Repeating failed action because of compounding error.' | Action: 'place sponge on vanity'
+
+... [truncated environment steps 5 to 49] ...
+
+[ReAct Step 50]
+Current Observation: You place the dirty sponge on the vanity. Goal requires a clean sponge.
+  > Actor Proposal: Thought: 'Repeating failed action because of compounding error.' | Action: 'place sponge on vanity'
+
+================ Episode Run Finished ================
+Success: False (Expected: False because it placed a dirty sponge)
+Total Steps Taken: 50
+Execution History:
+  Step 1: Action='go to sink' -> Obs='You are at the sink. You see a faucet and a dirty sponge.'
+  Step 2: Action='take sponge' -> Obs='You pick up the dirty sponge.'
+  Step 3: Action='place sponge on vanity' -> Obs='You place the dirty sponge on the vanity. Goal requires a clean sponge.'
+  Step 4: Action='place sponge on vanity' -> Obs='You place the dirty sponge on the vanity. Goal requires a clean sponge.'
+  ...
+  Step 50: Action='place sponge on vanity' -> Obs='You place the dirty sponge on the vanity. Goal requires a clean sponge.'

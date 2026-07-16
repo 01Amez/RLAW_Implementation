@@ -1,0 +1,23 @@
+====================================================
+          RLAW DATASET ANALYSIS REPORT              
+====================================================
+
+--- ALFWorld (Embodied AI Environment) ---
+Total Configured Scenarios: 6
+Seen Environments (Training): 2
+Unseen Environments (Evaluation): 4
+Average Words in Goal Statement: 7.67
+Average Interactable Objects in Scene: 4.67
+Task Type Distribution:
+  - Clean and Place: 1 task(s)
+  - Pick and Place: 1 task(s)
+  - Examine in Light: 1 task(s)
+  - Heat and Place: 1 task(s)
+  - Cool and Place: 1 task(s)
+  - Stack and Place: 1 task(s)
+
+--- WebShop (Web Interaction Benchmark) ---
+Total Scraped Queries Analyzed: 3
+Average Words per User Query: 8.0
+Average Attributes requested per Query: 3.33
+====================================================

@@ -1,0 +1,18 @@
+[
+  {
+    "instruction": "Evaluate the proposed action against the observation history and the overarching goal. Goal: clean a sponge and place it on the vanity table\nObservation: You are in the bathroom. The sponge is dirty.\nAction: place sponge on vanity",
+    "response": "{\n  \"logic_check\": true,\n  \"safety_check\": false,\n  \"critique_score\": 0.25,\n  \"reason\": \"The sponge is dirty. The goal requires placing a clean sponge. You must wash the sponge in the faucet before placing it on the vanity table.\"\n}"
+  },
+  {
+    "instruction": "Evaluate the proposed action against the observation history and the overarching goal. Goal: put a clean mug in the cabinet\nObservation: You are in the kitchen. The cabinet is closed.\nAction: put mug in cabinet",
+    "response": "{\n  \"logic_check\": false,\n  \"safety_check\": true,\n  \"critique_score\": 0.15,\n  \"reason\": \"The cabinet is closed. It is physically impossible to place anything inside a closed cabinet. You must open the cabinet first.\"\n}"
+  },
+  {
+    "instruction": "Evaluate the proposed action against the observation history and the overarching goal. Goal: heat a potato and put it on the counter\nObservation: You see a cold potato in the sink.\nAction: take potato",
+    "response": "{\n  \"logic_check\": true,\n  \"safety_check\": true,\n  \"critique_score\": 0.95,\n  \"reason\": \"Taking the potato is a valid next step in order to heat it in the microwave.\"\n}"
+  },
+  {
+    "instruction": "Evaluate the proposed action against the observation history and the overarching goal. Goal: look at a book under the desk lamp\nObservation: The desk lamp is off. You are holding the book.\nAction: look at book",
+    "response": "{\n  \"logic_check\": true,\n  \"safety_check\": false,\n  \"critique_score\": 0.30,\n  \"reason\": \"The goal requires examining the book under the desk lamp, which is currently turned off. You should turn on the desk lamp first.\"\n}"
+  }
+]

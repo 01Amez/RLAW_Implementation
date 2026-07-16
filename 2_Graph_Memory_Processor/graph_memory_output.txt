@@ -1,0 +1,10 @@
+Updating Graph Memory from raw observations...
+Adjacency matrix shape: torch.Size([3, 3])
+Nodes compiled: ['sponge', 'a faucet', 'sink']
+GAT Output representations shape: torch.Size([3, 16])
+
+--- Serialized Graph Memory (to be appended to LLM Prompt) ---
+Graph Memory Representation:
+- Entity: 'sponge' (object), State: 'clean', Relations: [in sink]
+- Entity: 'a faucet' (object), State: 'unknown', Relations: [isolated]
+- Entity: 'sink' (container), State: 'unknown', Relations: [isolated]
