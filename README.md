@@ -1,6 +1,6 @@
-# RLAW: Reward-Driven LLM Agent Workflow
+# Reward-Driven LLM Agent Workflows: Synthesizing POMDP Routing and Self-Correction for Autonomous Decision-Making
 
-This repository contains the complete implementation codebase for the research paper: **"Agent Intelligence Practice: Design, Implementation, and Performance Evaluation of LLM-Based Intelligent Agent Workflows"**.
+This repository contains the complete implementation codebase for the research paper: **"Reward-Driven LLM Agent Workflows: Synthesizing POMDP Routing and Self-Correction for Autonomous Decision-Making"**.
 
 The repository is structured to reflect the research workflow, divided into clear sequential steps (from dataset analysis to model training, memory construction, execution loops, and evaluation).
 
